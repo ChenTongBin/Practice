@@ -20,21 +20,27 @@ int main() {
 			break;
 			//显示员工
 		case 2:
+			wm.Show();
 			break;
 			//删除员工
 		case 3:
+			wm.Del();
 			break;
 			//修改员工
 		case 4:
+			wm.Mod();
 			break;
 			//查找员工
 		case 5:
+			wm.Seek();
 			break;
 			//排序员工
 		case 6:
+			wm.Sort();
 			break;
 			//清空文档
 		case 7:
+			wm.Clean();
 			break;
 		default:
 			cout << "功能输入错误！" << endl;

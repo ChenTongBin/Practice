@@ -25,8 +25,23 @@ public:
 	int getNum();
 	//初始化职工数组
 	void init();
+	//显示所有员工信息
+	void Show();
+	//判断删除、修改、查询的员工存不存在
+	int Exist(int id);
+	//删除员工
+	void Del();
+	//修改员工信息
+	void Mod();
+	//查找员工信息
+	void Seek();
+	//排序
+	void Sort();
+	//清空程序文件
+	void Clean();
 public:
 	AbstractWorker** Space;
 	int Num;
-	bool m_file;
+	bool m_fileExist = false;
+	bool m_fileEmp = false;
 };

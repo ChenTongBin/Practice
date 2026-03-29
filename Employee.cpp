@@ -7,10 +7,10 @@ Employee::Employee(int id, string name, int did) {
 }
 void Employee::ShowInfo() {
 		cout << "职工编号：" << this->m_id 
-			<< "\t职工姓名：" << this->m_name 
-			<< "\t职工岗位：" << this->GetDepName()
-			<< "\t职责：完成经理交代的任务" << endl;
+			<< "\t\t职工姓名：" << this->m_name 
+			<< "\t\t职工岗位：" << this->GetDepName()
+			<< "\t\t职责：完成经理交代的任务" << endl;
 	}
 string Employee::GetDepName() {
-		return "普通员工";
+		return "员工";
 	}

@@ -6,9 +6,9 @@ Manager::Manager(int id, string name, int did) {
 }
 void Manager::ShowInfo() {
 	cout << "职工编号：" << this->m_id
-		<< "\t职工姓名：" << this->m_name
-		<< "\t职工岗位：" << this->GetDepName()
-		<< "\t职责：下发任务给员工并受老板监督" << endl;
+		<< "\t\t职工姓名：" << this->m_name
+		<< "\t\t职工岗位：" << this->GetDepName()
+		<< "\t\t职责：下发任务给员工并受老板监督" << endl;
 }
 string Manager::GetDepName() {
 	return "经理";
