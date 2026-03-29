@@ -135,6 +135,7 @@ void WorkerManage::Add() {
 		this->Space = NewSpace;
 		this->Num = this->Num + NewNum;
 		Save();
+		this->m_fileExist = false;
 		this->m_fileEmp = false;
 		cout << "成功添加" << NewNum << "名职工" << endl;
 		
